@@ -1,0 +1,12 @@
+
+
+# Local environment variables
+.env
+
+# Local Docker Compose for development
+docker-compose.dev.yml
+
+# Cypress test results (if not tracked separately)
+tests/e2e/videos/
+tests/e2e/screenshots/
+
